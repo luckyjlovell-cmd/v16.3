@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Lanterns of Larkfen · v16.3 The Living World Update</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="game-canvas" aria-label="Lanterns of Larkfen World"></canvas>
+
+  <!-- Top HUD -->
+  <div id="hud-top">
+    <div id="hud-left">
+      <button id="btn-menu" class="icon-btn" title="Menu / Pause (Esc)" aria-label="Open Menu">☰</button>
+      <div class="hud-card">
+        <div class="hud-head">
+          <span id="hud-region">Larkfen Village</span>
+          <button id="btn-obj-toggle" class="mini-toggle" title="Collapse objective">▾</button>
+        </div>
+        <div id="hud-clock">Day 1 · Spring · 09:00 · Clear</div>
+        <div id="hud-obj-body">
+          <div id="hud-objective">Speak with Mira beside the Wishing Well in Larkfen Village.</div>
+          <div id="hud-stats">✦ 0/8 · 🧰 0/8 · 🪙 25 · 🐟 0</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="hud-right">
+      <button id="btn-audio" class="icon-btn" title="Toggle Audio" aria-label="Toggle Audio">♪</button>
+      <div class="minimap-wrap">
+        <div class="minimap-head">
+          <span>Valley Map</span>
+          <button id="btn-map-toggle" class="mini-toggle" title="Collapse minimap">▾</button>
+        </div>
+        <div id="minimap-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contextual Prompt -->
+  <div id="interact-prompt" class="hidden"></div>
+  <div id="dev-coords" class="hidden"></div>
+  <div id="qa-panel" class="hidden" aria-label="QA Debug Controls"></div>
+
+  <!-- Mobile-First Touch Controls -->
+  <div id="controls-layer">
+    <div id="joy-zone" aria-label="Movement Joystick"><div id="joy-knob"></div></div>
+    <div id="action-pad">
+      <button id="btn-sprint" class="ctrl-btn" aria-label="Sprint">Run</button>
+      <button id="btn-act" class="ctrl-btn" aria-label="Interact">✦<span id="act-label">Act</span></button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Title Screen -->
+  <div id="title-screen" class="overlay"></div>
+
+  <!-- Hamburger Pause Menu -->
+  <div id="menu-overlay" class="overlay hidden">
+    <div class="menu-shell">
+      <div class="menu-header">
+        <strong>Lanterns of Larkfen · v16.2</strong>
+        <button id="menu-close" class="btn small">Resume</button>
+      </div>
+      <div id="menu-tabs"></div>
+      <div id="menu-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal (Dialogue, Story Sequences, Puzzles, Shops, Fishing, Notice Board, Confirmations) -->
+  <div id="modal-overlay" class="overlay hidden">
+    <div class="modal-shell">
+      <div class="modal-head">
+        <h2 id="modal-title">Dialog</h2>
+        <button id="modal-close" class="btn small">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modular v16.2 Scripts (strict dependency order) -->
+  <script src="js/core/events.js"></script>
+  <script src="js/data/assets.js"></script>
+  <script src="js/data/inline_world_data.js"></script>
+  <script src="js/data/items.js"></script>
+  <script src="js/data/story.js"></script>
+  <script src="js/core/save.js"></script>
+  <script src="js/data/world.js"></script>
+  <script src="js/world_v16/templates.js"></script>
+  <script src="js/world_v16/plaza_scene.js"></script>
+  <script src="js/world_v16/npc_controller.js"></script>
+  <script src="js/world_v16/scene_editor.js"></script>
+  <script src="js/world_v16/scene_renderer.js"></script>
+  <script src="js/data/npcs.js"></script>
+  <script src="js/data/quests.js"></script>
+  <script src="js/systems/physics.js"></script>
+  <script src="js/systems/pathfinding.js"></script>
+  <script src="js/systems/occlusion.js"></script>
+  <script src="js/systems/environment.js"></script>
+  <script src="js/systems/animation.js"></script>
+  <script src="js/systems/audio.js"></script>
+  <script src="js/systems/fishing.js"></script>
+  <script src="js/ui/menus.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

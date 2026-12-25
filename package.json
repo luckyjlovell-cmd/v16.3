@@ -1,0 +1,21 @@
+{
+  "name": "lanterns-of-larkfen",
+  "version": "16.3.0",
+  "description": "Lanterns of Larkfen v16.3 \u2014 The Living World Update (Authoritative Polygons, Elevation/Stairs, 3D Occlusion, Animated Water, 6-Frame Directional NPCs & Cohesive Chests)",
+  "main": "index.html",
+  "scripts": {
+    "test": "node tests/run_tests.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "rpg",
+    "html5",
+    "canvas",
+    "adventure",
+    "story-driven",
+    "fishing",
+    "puzzles",
+    "mobile-landscape"
+  ],
+  "license": "MIT"
+}

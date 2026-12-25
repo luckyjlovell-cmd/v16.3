@@ -1,0 +1,499 @@
+{
+  "version": "16.2.0",
+  "measuredFPS": {
+    "frames": 73,
+    "ms": 1213,
+    "fps": 60.2
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "groundTruthSummary": "37/37",
+  "groundTruthFailures": [],
+  "regressionsSummary": "8/8",
+  "regressions": {
+    "REG-001": {
+      "pass": true,
+      "details": "Apiary fences, sunflowers, beehives & nearby lantern posts 100% solid"
+    },
+    "REG-002": {
+      "pass": true,
+      "wbSWtoNE": {
+        "endX": 329,
+        "endY": 416,
+        "elev": 0,
+        "distToGoal": 8,
+        "trail": [
+          [
+            162,
+            504,
+            0
+          ],
+          [
+            244,
+            459,
+            0
+          ],
+          [
+            329,
+            416,
+            0
+          ]
+        ]
+      },
+      "wbNEtoSW": {
+        "endX": 169,
+        "endY": 500,
+        "elev": 0,
+        "distToGoal": 8,
+        "trail": [
+          [
+            336,
+            412,
+            0
+          ],
+          [
+            256,
+            453,
+            0
+          ],
+          [
+            169,
+            500,
+            0
+          ]
+        ]
+      },
+      "sbCrossing": {
+        "endX": 672,
+        "endY": 697,
+        "elev": 0,
+        "distToGoal": 7,
+        "trail": [
+          [
+            672,
+            508,
+            0
+          ],
+          [
+            672,
+            595,
+            0
+          ],
+          [
+            672,
+            697,
+            0
+          ]
+        ]
+      },
+      "obCenter": {
+        "endX": 925,
+        "endY": 414,
+        "elev": 0,
+        "distToGoal": 7,
+        "trail": [
+          [
+            718,
+            414,
+            0
+          ],
+          [
+            817,
+            414,
+            0
+          ],
+          [
+            925,
+            414,
+            0
+          ]
+        ]
+      },
+      "obSouth": {
+        "endX": 773,
+        "endY": 672,
+        "elev": 0,
+        "distToGoal": 5,
+        "trail": [
+          [
+            566,
+            672,
+            0
+          ],
+          [
+            665,
+            672,
+            0
+          ],
+          [
+            773,
+            672,
+            0
+          ]
+        ]
+      },
+      "aStarOk": true
+    },
+    "REG-003": {
+      "pass": true,
+      "chickPos": [
+        382,
+        432
+      ]
+    },
+    "REG-004": {
+      "pass": true,
+      "pierWalk": {
+        "endX": 512,
+        "endY": 593,
+        "elev": 0,
+        "distToGoal": 7,
+        "trail": [
+          [
+            628,
+            514,
+            0
+          ],
+          [
+            599,
+            540,
+            0
+          ],
+          [
+            552,
+            572,
+            0
+          ],
+          [
+            512,
+            593,
+            0
+          ]
+        ]
+      },
+      "aStarOk": true
+    },
+    "REG-005": {
+      "pass": true,
+      "orchardUp": {
+        "endX": 362,
+        "endY": 244,
+        "elev": 1,
+        "distToGoal": 7,
+        "trail": [
+          [
+            534,
+            366,
+            0
+          ],
+          [
+            492,
+            319,
+            -1
+          ],
+          [
+            439,
+            270,
+            1
+          ],
+          [
+            362,
+            244,
+            1
+          ]
+        ]
+      },
+      "orchardCliffDropDist": 121,
+      "woodsUp": {
+        "endX": 1072,
+        "endY": 463,
+        "elev": 1,
+        "distToGoal": 7,
+        "trail": [
+          [
+            992,
+            614,
+            0
+          ],
+          [
+            1031,
+            557,
+            -1
+          ],
+          [
+            1069,
+            493,
+            1
+          ],
+          [
+            1072,
+            463,
+            1
+          ]
+        ]
+      },
+      "belfryUp": {
+        "endX": 1148,
+        "endY": 151,
+        "elev": 2,
+        "distToGoal": 7,
+        "trail": [
+          [
+            944,
+            344,
+            0
+          ],
+          [
+            960,
+            292,
+            -1
+          ],
+          [
+            981,
+            249,
+            1
+          ],
+          [
+            1079,
+            242,
+            1
+          ],
+          [
+            1108,
+            204,
+            -1
+          ],
+          [
+            1148,
+            151,
+            2
+          ]
+        ]
+      }
+    },
+    "REG-006": {
+      "pass": true,
+      "npcViolations": 0,
+      "animalViolations": 0
+    },
+    "REG-007": {
+      "pass": true,
+      "belfryEnd": [
+        583,
+        664
+      ],
+      "woodsEnd": [
+        462,
+        594
+      ],
+      "villageEnd": [
+        1113,
+        523
+      ]
+    },
+    "REG-008": {
+      "pass": true,
+      "count": 8
+    }
+  },
+  "npcSimulation": {
+    "npcViolations": 0,
+    "animalViolations": 0,
+    "npcSummary": {
+      "mira": {
+        "movedPx": 756,
+        "facings": [
+          "right",
+          "up",
+          "left"
+        ]
+      },
+      "pip": {
+        "movedPx": 1067,
+        "facings": [
+          "left",
+          "right",
+          "up"
+        ]
+      },
+      "bram": {
+        "movedPx": 719,
+        "facings": [
+          "up",
+          "right",
+          "left",
+          "down"
+        ]
+      },
+      "tessa": {
+        "movedPx": 912,
+        "facings": [
+          "up",
+          "right",
+          "down",
+          "left"
+        ]
+      },
+      "finnegan": {
+        "movedPx": 753,
+        "facings": [
+          "up",
+          "left",
+          "down",
+          "right"
+        ]
+      },
+      "vesper": {
+        "movedPx": 726,
+        "facings": [
+          "up",
+          "right",
+          "left",
+          "down"
+        ]
+      }
+    }
+  },
+  "interiorsSummary": "7/7",
+  "interiors": [
+    {
+      "id": "home",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    },
+    {
+      "id": "hearthstone_hall",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    },
+    {
+      "id": "cider_barn",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    },
+    {
+      "id": "herbalist_cottage",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    },
+    {
+      "id": "ruin_chamber",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    },
+    {
+      "id": "ruin_vault",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    },
+    {
+      "id": "lighthouse_room",
+      "spawnWalkable": true,
+      "exitReachable": true,
+      "pass": true
+    }
+  ],
+  "chests": [
+    {
+      "id": "ch_v1",
+      "rid": "village",
+      "style": "wood",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_v2",
+      "rid": "village",
+      "style": "iron",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_o1",
+      "rid": "orchard",
+      "style": "wood",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_o2",
+      "rid": "orchard",
+      "style": "ornate",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_w1",
+      "rid": "woods",
+      "style": "moss",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_w2",
+      "rid": "woods",
+      "style": "wood",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_b1",
+      "rid": "belfry",
+      "style": "ornate",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    },
+    {
+      "id": "ch_b2",
+      "rid": "belfry",
+      "style": "iron",
+      "closedLoaded": true,
+      "openLoaded": true,
+      "solid": true,
+      "ok": true
+    }
+  ],
+  "evidenceShots": [
+    "docs/evidence/reg001_orchard_apiary.png",
+    "docs/evidence/reg002_village_west_bridge.png",
+    "docs/evidence/reg003_orchard_barn_chicken.png",
+    "docs/evidence/reg004_woods_pier_interact.png",
+    "docs/evidence/reg005_orchard_stairs_cliff.png",
+    "docs/evidence/reg006_npcs_animated.png",
+    "docs/evidence/reg007_belfry_deep_pier.png",
+    "docs/evidence/reg008_cohesive_chests.png"
+  ],
+  "atlasPages": [
+    "docs/atlas/atlas_village.jpg",
+    "docs/atlas/atlas_orchard.jpg",
+    "docs/atlas/atlas_woods.jpg",
+    "docs/atlas/atlas_belfry.jpg",
+    "docs/atlas/atlas_home.jpg",
+    "docs/atlas/atlas_hearthstone_hall.jpg",
+    "docs/atlas/atlas_cider_barn.jpg",
+    "docs/atlas/atlas_herbalist_cottage.jpg",
+    "docs/atlas/atlas_ruin_chamber.jpg",
+    "docs/atlas/atlas_ruin_vault.jpg",
+    "docs/atlas/atlas_lighthouse_room.jpg"
+  ]
+}
